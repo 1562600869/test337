@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "name": "User Service API",
+  "endpoints": [
+    {
+      "name": "GetUser",
+      "request": {
+        "method": "GET",
+        "path": "/api/users/1"
+      },
+      "response": [
+        {
+          "response": {
+            "status": 200,
+            "body": {
+              "id": { "type": "number", "required": true },
+              "name": { "type": "string", "required": true },
+              "email": { "type": "string", "required": false },
+              "phone": { "type": "string", "required": true }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
